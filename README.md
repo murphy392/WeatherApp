@@ -1,2 +1,2 @@
-# WeatherApp
-Java Spring boot weather app
+## WeatherApp
+Java Spring boot weather app 🌩️
